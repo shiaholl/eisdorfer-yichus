@@ -2491,57 +2491,105 @@
                 }
               },
               {
-                "pair": [
-                  {
-                    "key": "e_km",
-                    "name": {
-                      "yi": "ר' קלונימוס מאיר, ר' אליהו צבי, ר' נתן אברהם אייזדארפער",
-                      "en": "R' Kalonymus Meir, R' Eliyahu Tzvi, R' Nosson Avraham Eisdorfer"
+                "beside": true,
+                "stackNarrow": true,
+                "tracks": [
+                  [
+                    {
+                      "node": {
+                        "key": "e_km",
+                        "name": {
+                          "yi": "ר' קלונימוס מאיר ז\"ל און רבקה (פריעדמאן) אייזדארפער ע\"ה",
+                          "en": "R' Kalonymus Meir z\"l & Rivka (Friedman) Eisdorfer a\"h"
+                        },
+                        "tag": {
+                          "yi": "יולניצא",
+                          "en": "Yulnitza"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "עלטערן פון ר' אברהם פנחס אייזדארפער הי\"ד",
+                            "en": "Parents of R' Avraham Pinchas Eisdorfer הי\"ד"
+                          },
+                          "town": {
+                            "yi": "יולניצא, קארפאטן",
+                            "en": "Yulnitza, Carpathian Ruthenia"
+                          },
+                          "story": {
+                            "yi": "הרה\"ח ר' קלונימוס מאיר אייזדארפער ז\"ל מיולניצא און זיין ווייב רבקה (פריעדמאן) ע\"ה, עלטערן פון ר' אברהם פנחס אייזדארפער הי\"ד, פארשריבן אויף עמוד 1 פונעם זכרון-בוך.",
+                            "en": "R' Kalonymus Meir Eisdorfer z\"l of Yulnitza and his wife Rivka (Friedman) a\"h, parents of R' Avraham Pinchas Eisdorfer הי\"ד, recorded on page 1 of the memorial book."
+                          }
+                        }
+                      }
                     },
-                    "tag": {
-                      "yi": "יולניצא · 3 דורות",
-                      "en": "Yulnitza · 3 gens"
+                    {
+                      "node": {
+                        "key": "e_et",
+                        "name": {
+                          "yi": "ר' אליהו צבי אייזדארפער ז\"ל",
+                          "en": "R' Eliyahu Tzvi Eisdorfer z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון ר' קלונימוס מאיר אייזדארפער ז\"ל",
+                            "en": "Father of R' Kalonymus Meir Eisdorfer z\"l"
+                          },
+                          "story": {
+                            "yi": "הרה\"ח ר' אליהו צבי אייזדארפער ז\"ל, טאטע פון ר' קלונימוס מאיר אייזדארפער מיולניצא, פארשריבן אויף עמוד 1 פונעם זכרון-בוך.",
+                            "en": "R' Eliyahu Tzvi Eisdorfer z\"l, father of R' Kalonymus Meir Eisdorfer of Yulnitza, recorded on page 1 of the memorial book."
+                          }
+                        }
+                      }
                     },
-                    "detail": {
-                      "role": {
-                        "yi": "די עלטערע אייזדארפער דורות (עמוד 1 אין זכרון-בוך)",
-                        "en": "Earlier Eisdorfer paternal generations (Memorial Book p. 1)"
-                      },
-                      "town": {
-                        "yi": "יולניצא, קארפאטן",
-                        "en": "Yulnitza, Carpathian Ruthenia"
-                      },
-                      "story": {
-                        "yi": "דריי עלטערע דורות פון דער אייזדארפער משפחה אויף עמוד 1 פונעם זכרון-בוך: ר' אברהם פנחס בן הרה\"ח ר' קלונימוס מאיר ז\"ל מיולניצא, בן הרה\"ח ר' אליהו צבי ז\"ל, בן הרה\"ח ר' נתן אברהם ז\"ל. ר' קלונימוס מאיר'ס ווייב איז געווען רבקה (פריעדמאן), די מאמע פון ר' אברהם פנחס.",
-                        "en": "Three earlier Eisdorfer paternal generations recorded on page 1 of the memorial book: R' Avraham Pinchas, son of R' Kalonymus Meir of Yulnitza, son of R' Eliyahu Tzvi, son of R' Nosson Avraham Eisdorfer. R' Kalonymus Meir's wife was Rivka (Friedman), the mother of R' Avraham Pinchas."
+                    {
+                      "node": {
+                        "key": "e_na",
+                        "name": {
+                          "yi": "ר' נתן אברהם אייזדארפער ז\"ל",
+                          "en": "R' Nosson Avraham Eisdorfer z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון ר' אליהו צבי אייזדארפער ז\"ל",
+                            "en": "Father of R' Eliyahu Tzvi Eisdorfer z\"l"
+                          },
+                          "story": {
+                            "yi": "הרה\"ח ר' נתן אברהם אייזדארפער ז\"ל, דער עלטסטער פארשריבענער אייזדארפער דור אויף עמוד 1 פונעם זכרון-בוך.",
+                            "en": "R' Nosson Avraham Eisdorfer z\"l, the earliest recorded Eisdorfer paternal generation on page 1 of the memorial book."
+                          }
+                        }
                       }
                     }
-                  },
-                  {
-                    "key": "e_ros",
-                    "name": {
-                      "yi": "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל און דרעזיל (פריעדמאן) ע\"ה",
-                      "en": "R' Yeshaya Menachem Mendel & Drezil (Friedman) Rosenbaum"
-                    },
-                    "tag": {
-                      "yi": "אילניצע · דאמאץ",
-                      "en": "Iloncza · Damack"
-                    },
-                    "detail": {
-                      "role": {
-                        "yi": "עלטערן פון שבע (ראזענבוים) אייזדארפער הי\"ד",
-                        "en": "Parents of Sheva (Rosenbaum) Eisdorfer הי\"ד"
-                      },
-                      "town": {
-                        "yi": "אילניצע און דאמאץ",
-                        "en": "Iloncza (Ilnice) & Damack"
-                      },
-                      "story": {
-                        "yi": "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל איז געבוירן געווארן ארום 1847, א זון פון ר' שמואל און הני ליבא ראזענבוים, און איז נפטר געווארן ו' אייר תרפ\"ד (10 מאי 1924) אין אילניצע. זיין ווייב דרעזיל (פריעדמאן) ע\"ה איז געבוירן געווארן ארום 1850, א טאכטער פון ר' אברהם אליהו און איטא, און זיי האבן געוואוינט אין אילניצע. דרעזיל איז נפטר געווארן ה' אדר א' תרפ\"ז (7 פעברואר 1927) אין דאמאץ, ווען זי איז געקומען באזוכן איר טאכטער לאה רחל ווייס. אין דאמאץ האבן געוואוינט נאר צוויי אידישע משפחות און עס איז נישט געווען קיין אידישער בית החיים, האט מען איר באערדיגט אינדרויסן פון דעם פארקאן פונעם בית החיים. איבער זעכציג יאר שפעטער, אין 1989, האבן איר אייניקל שרה (אייזדארפער) לאנדא און איר מאן אברהם צבי לאנדא פון ניו יארק געפונען די מצבה און איר צוריק אויפגעשטעלט אזוי ווי זי שטייט היינט. דאס איז די איינציגסטע אידישע מצבה אין דעם גאנצן דארף.",
-                        "en": "R' Yeshaya Menachem Mendel Rosenbaum z\"l was born about 1847, a son of R' Shmuel and Hani Lieba Rosenbaum, and passed away on 6 Iyar 5684 (May 10, 1924) in Iloncza. His wife Drezil (Friedman) a\"h was born about 1850, a daughter of R' Avraham Eliyahu and Yitta, and they lived in Iloncza. Drezil passed away on 5 Adar I 5687 (February 7, 1927) in Damack, while she was visiting her daughter Leah Rachel Weiss. Only two Jewish families lived in Damack and there was no Jewish cemetery, so she was buried outside the fence of the cemetery. Over sixty years later, in 1989, her granddaughter Sarah (Eisdorfer) Landau and her husband Avraham Tzvi Landau of New York found the matzeiva and rebuilt it the way it stands today. It is the only Jewish gravestone in the entire village."
+                  ],
+                  [
+                    {
+                      "node": {
+                        "key": "e_ros",
+                        "name": {
+                          "yi": "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל און דרעזיל (פריעדמאן) ע\"ה",
+                          "en": "R' Yeshaya Menachem Mendel & Drezil (Friedman) Rosenbaum"
+                        },
+                        "tag": {
+                          "yi": "אילניצע · דאמאץ",
+                          "en": "Iloncza · Damack"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "עלטערן פון שבע (ראזענבוים) אייזדארפער הי\"ד",
+                            "en": "Parents of Sheva (Rosenbaum) Eisdorfer הי\"ד"
+                          },
+                          "town": {
+                            "yi": "אילניצע און דאמאץ",
+                            "en": "Iloncza (Ilnice) & Damack"
+                          },
+                          "story": {
+                            "yi": "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל איז געבוירן געווארן ארום 1847, א זון פון ר' שמואל און הני ליבא ראזענבוים, און איז נפטר געווארן ו' אייר תרפ\"ד (10 מאי 1924) אין אילניצע. זיין ווייב דרעזיל (פריעדמאן) ע\"ה איז געבוירן געווארן ארום 1850, א טאכטער פון ר' אברהם אליהו און איטא, און זיי האבן געוואוינט אין אילניצע. דרעזיל איז נפטר געווארן ה' אדר א' תרפ\"ז (7 פעברואר 1927) אין דאמאץ, ווען זי איז געקומען באזוכן איר טאכטער לאה רחל ווייס. אין דאמאץ האבן געוואוינט נאר צוויי אידישע משפחות און עס איז נישט געווען קיין אידישער בית החיים, האט מען איר באערדיגט אינדרויסן פון דעם פארקאן פונעם בית החיים. איבער זעכציג יאר שפעטער, אין 1989, האבן איר אייניקל שרה (אייזדארפער) לאנדא און איר מאן אברהם צבי לאנדא פון ניו יארק געפונען די מצבה און איר צוריק אויפגעשטעלט אזוי ווי זי שטייט היינט. דאס איז די איינציגסטע אידישע מצבה אין דעם גאנצן דארף.",
+                            "en": "R' Yeshaya Menachem Mendel Rosenbaum z\"l was born about 1847, a son of R' Shmuel and Hani Lieba Rosenbaum, and passed away on 6 Iyar 5684 (May 10, 1924) in Iloncza. His wife Drezil (Friedman) a\"h was born about 1850, a daughter of R' Avraham Eliyahu and Yitta, and they lived in Iloncza. Drezil passed away on 5 Adar I 5687 (February 7, 1927) in Damack, while she was visiting her daughter Leah Rachel Weiss. Only two Jewish families lived in Damack and there was no Jewish cemetery, so she was buried outside the fence of the cemetery. Over sixty years later, in 1989, her granddaughter Sarah (Eisdorfer) Landau and her husband Avraham Tzvi Landau of New York found the matzeiva and rebuilt it the way it stands today. It is the only Jewish gravestone in the entire village."
+                          }
+                        }
                       }
                     }
-                  }
+                  ]
                 ]
               }
             ],
@@ -2754,38 +2802,113 @@
                       "en": "Bekescsaba, Hungary"
                     },
                     "story": {
-                      "yi": "ר' ישראל וועבער, מראשי הקהילה אין בעקעס-טשאבע, און זיין ווייב גענענדל. ער איז געווען אן איידעם ביי ר' אשר זאבעל (איידעם ביי ר' מרדכי אהרן מענצער, זון פון ר' ישכר דוב מענצער אב\"ד יאקא, זון פונעם מקובל ר' יצחק באנהארד מחבר פון 33 ספרים). ר' אשר זאבעל'ס טאטע ר' ישעיה יחיאל זאבעל איז געווען אן איידעם ביי ר' שמואל צילץ (אב\"ד יאקא און ראב\"ד ניקלסבורג), זון פון ר' משה ליב צילץ (ראב\"ד ניקלסבורג), איידעם פון ר' אברהם אבעלעס מסערדאהעלי, ר' אלכסנדר מייזליש, ר' רפאל בעל תוספת שבת, הב\"ח, הרמ\"א, המשאת בנימין והחלקת מחוקק. זייער זון ר' אברהם יודא וועבער איז געבוירן געווארן אין בעקעס-טשאבע, אונגארן. גענענדל אלטמאן, זייער אייניקל, און גענענדל פישביין, זייער אור-אייניקל, טראגן גענענדל'ס נאמען.",
-                      "en": "R' Yisrael Weber, communal leader of Bekescsaba, and his wife Genendel. He was a son-in-law of R' Asher Zabel. Through the Zabel marriage this line connects to R' Yissachar Dov Mentzer (ABD Jelka) and Kabbalist R' Yitzchak Banhard (33 seforim), and through R' Yeshaya Yechiel Zabel to R' Shmuel & R' Moshe Leib Tziltz (Ra'avad of Nikolsburg), R' Avraham Abeles of Szerdahely, R' Alexander Meisels, and R' Refael Baal Tosafos Shabbos (descendant of the Bach, Rema, Mas'as Binyamin & Chelkas Mechokek). Their son R' Avraham Yuda Weber was born in Bekescsaba, Hungary. Genendel Altman, their granddaughter, and Genendel Fishbein, their great-granddaughter, carry Genendel's name."
+                      "yi": "ר' ישראל וועבער ז\"ל, מראשי הקהילה אין בעקעס-טשאבע, און זיין ווייב גענענדל הי\"ד (טאכטער פון ר' אשר זאבעל ז\"ל). זייער זון ר' אברהם יודא וועבער איז געבוירן געווארן אין בעקעס-טשאבע, אונגארן. גענענדל אלטמאן ע\"ה, זייער אייניקל, און גענענדל פישביין, זייער אור-אייניקל, טראגן גענענדל'ס נאמען.",
+                      "en": "R' Yisrael Weber z\"l, communal leader of Bekescsaba, and his wife Genendel הי\"ד (daughter of R' Asher Zabel z\"l). Their son R' Avraham Yuda Weber was born in Bekescsaba, Hungary. Genendel Altman a\"h, their granddaughter, and Genendel Fishbein, their great-granddaughter, carry Genendel's name."
                     }
                   }
                 }
               },
               {
-                "node": {
-                  "key": "w_yos",
-                  "name": {
-                    "yi": "ר' יוסף, ר' שמואל, ר' אפרים וועבער",
-                    "en": "R' Yosef, R' Shmuel, R' Ephraim Weber"
-                  },
-                  "tag": {
-                    "yi": "מאקעווע · גזע הרמ\"א",
-                    "en": "Mako · Rema line"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "3 עלטערע וועבער דורות (עמוד 1-2 אין זכרון-בוך)",
-                      "en": "3 earlier Weber generations (Memorial Book pp. 1-2)"
+                "beside": true,
+                "stackNarrow": true,
+                "tracks": [
+                  [
+                    {
+                      "node": {
+                        "key": "w_yos",
+                        "name": {
+                          "yi": "ר' יוסף וועבער ז\"ל",
+                          "en": "R' Yosef Weber z\"l"
+                        },
+                        "tag": {
+                          "yi": "מאקעווע",
+                          "en": "Mako"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון ר' ישראל וועבער ז\"ל",
+                            "en": "Father of R' Yisrael Weber z\"l"
+                          },
+                          "town": {
+                            "yi": "מאקעווע, אונגארן",
+                            "en": "Mako, Hungary"
+                          },
+                          "story": {
+                            "yi": "ר' יוסף וועבער ז\"ל ממאקעווע, טאטע פון ר' ישראל וועבער. ער איז געווען אן איידעם ביי ר' מרדכי קליין, א נכד פונעם הייליגן רמ\"א (עמוד 1-2 אין זכרון-בוך).",
+                            "en": "R' Yosef Weber z\"l of Mako, father of R' Yisrael Weber. He was a son-in-law of R' Mordechai Klein, a descendant of the Rema (Memorial Book pp. 1-2)."
+                          }
+                        }
+                      }
                     },
-                    "town": {
-                      "yi": "מאקעווע, אונגארן",
-                      "en": "Mako, Hungary"
+                    {
+                      "node": {
+                        "key": "w_shm",
+                        "name": {
+                          "yi": "ר' שמואל וועבער ז\"ל",
+                          "en": "R' Shmuel Weber z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון ר' יוסף וועבער ז\"ל",
+                            "en": "Father of R' Yosef Weber z\"l"
+                          },
+                          "story": {
+                            "yi": "ר' שמואל וועבער ז\"ל, טאטע פון ר' יוסף וועבער ממאקעווע, פארשריבן אין דעם אייזדארפער זכרון-בוך (עמוד 1-2).",
+                            "en": "R' Shmuel Weber z\"l, father of R' Yosef Weber of Mako, recorded in the Eisdorfer memorial book (pp. 1-2)."
+                          }
+                        }
+                      }
                     },
-                    "story": {
-                      "yi": "ר' יוסף וועבער ממאקעווע (איידעם ביי ר' מרדכי קליין, נכד הרמ\"א), זון פון ר' שמואל, זון פון ר' אפרים וועבער מגזע רבינו הרמ\"א. דער בעלזער רב (מהר\"א זי\"ע) האט עדות געזאגט אז משפחת וועבער איז א מיוחסת'ע משפחה מצאצאי הרמ\"א.",
-                      "en": "R' Yosef Weber of Mako (son-in-law of R' Mordechai Klein, descendant of the Rema), son of R' Shmuel, son of R' Ephraim Weber of the lineage of the Rema. The Belzer Rebbe (Mahara zt\"l) attested that the Weber family descends directly from the Rema."
+                    {
+                      "node": {
+                        "key": "w_eph",
+                        "name": {
+                          "yi": "ר' אפרים וועבער ז\"ל",
+                          "en": "R' Ephraim Weber z\"l"
+                        },
+                        "tag": {
+                          "yi": "גזע הרמ\"א",
+                          "en": "Rema line"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון ר' שמואל וועבער ז\"ל",
+                            "en": "Father of R' Shmuel Weber z\"l"
+                          },
+                          "story": {
+                            "yi": "ר' אפרים וועבער ז\"ל מגזע רבינו הרמ\"א. דער בעלזער רב (מהר\"א זי\"ע) האט עדות געזאגט אז משפחת וועבער איז א מיוחסת'ע משפחה מצאצאי הרמ\"א (עמוד 1-2 אין זכרון-בוך).",
+                            "en": "R' Ephraim Weber z\"l, of the lineage of the Rema. The Belzer Rebbe (Mahara zt\"l) attested that the Weber family descends directly from the Rema (Memorial Book pp. 1-2)."
+                          }
+                        }
+                      }
                     }
-                  }
-                }
+                  ],
+                  [
+                    {
+                      "node": {
+                        "key": "w_zab",
+                        "name": {
+                          "yi": "ר' אשר זאבעל ז\"ל",
+                          "en": "R' Asher Zabel z\"l"
+                        },
+                        "tag": {
+                          "yi": "טאטע פון גענענדל וועבער",
+                          "en": "Father of Genendel Weber"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון גענענדל וועבער · שווער פון ר' ישראל וועבער ז\"ל",
+                            "en": "Father of Genendel Weber · Father-in-law of R' Yisrael Weber z\"l"
+                          },
+                          "story": {
+                            "yi": "ר' אשר זאבעל ז\"ל, טאטע פון גענענדל וועבער און שווער פון ר' ישראל וועבער. ער איז געווען אן איידעם ביי ר' מרדכי אהרן מענצער, זון פון ר' ישכר דוב מענצער אב\"ד יאקא, זון פונעם מקובל ר' יצחק באנהארד מחבר פון 33 ספרים. ר' אשר זאבעל'ס טאטע ר' ישעיה יחיאל זאבעל איז געווען אן איידעם ביי ר' שמואל צילץ (אב\"ד יאקא און ראב\"ד ניקלסבורג), זון פון ר' משה ליב צילץ (ראב\"ד ניקלסבורג), איידעם פון ר' אברהם אבעלעס מסערדאהעלי, ר' אלכסנדר מייזליש, ר' רפאל בעל תוספת שבת, הב\"ח, הרמ\"א, המשאת בנימין והחלקת מחוקק.",
+                            "en": "R' Asher Zabel z\"l, father of Genendel Weber and father-in-law of R' Yisrael Weber. He was a son-in-law of R' Mordechai Aharon Mentzer, son of R' Yissachar Dov Mentzer (ABD Jelka), son of the Kabbalist R' Yitzchak Banhard (author of 33 seforim). His father R' Yeshaya Yechiel Zabel was a son-in-law of R' Shmuel Tziltz (ABD Jelka and Ra'avad of Nikolsburg), son of R' Moshe Leib Tziltz (Ra'avad of Nikolsburg), connecting to R' Avraham Abeles of Szerdahely, R' Alexander Meisels, and R' Refael Baal Tosafos Shabbos (descendant of the Bach, Rema, Mas'as Binyamin and Chelkas Mechokek)."
+                          }
+                        }
+                      }
+                    }
+                  ]
+                ]
               }
             ],
             [
@@ -3006,8 +3129,8 @@
                         "key": "w_ys2",
                         "tzadik": true,
                         "name": {
-                          "yi": "★ ר' יצחק כ\"ץ מסטעפאן, ★ ר' נפתלי כ\"ץ מלובלין, ר' יצחק מפראג",
-                          "en": "★ R' Yitzchak Katz of Stepan, ★ R' Naftali Katz of Lublin, R' Yitzchak of Prague"
+                          "yi": "★ ר' יצחק הכהן כ\"ץ מסטעפאן זצ\"ל",
+                          "en": "★ R' Yitzchak HaKohen Katz of Stepan zt\"l"
                         },
                         "tag": {
                           "yi": "שאול וואהל · מהר\"ם פדובה · מהרש\"ל",
@@ -3015,12 +3138,59 @@
                         },
                         "detail": {
                           "role": {
-                            "yi": "עלטערן פונעם בעל סמיכת חכמים (עמוד 4-6)",
-                            "en": "Ancestors of the Semichas Chachamim (Memorial Book pp. 4-6)"
+                            "yi": "טאטע פונעם בעל סמיכת חכמים זצ\"ל",
+                            "en": "Father of the Baal Semichas Chachamim zt\"l"
                           },
                           "story": {
-                            "yi": "ר' יצחק כ\"ץ מסטעפאן (איידעם ביי ר' יהודה וואהל קצנלבויגן בן ר' שאול וואהל מבריסק, ר' שמואל יהודה, המהר\"ם מפדובה, מהר\"י מינץ, ראבי\"ה; און אויך ביי ר' מנחם מענדל מרגליות, ר' משה חריף מלבוב, ר' שלום שכנא מלובלין, מהרש\"ל השני), זון פון ר' נפתלי כ\"ץ מלובלין, זון פון ר' יצחק מפראג (איידעם פונעם מהר\"ל מפראג).",
-                            "en": "R' Yitzchak Katz of Stepan (married into the lines of R' Shaul Wahl of Brisk, Maharam Padua, Mahari Mintz, Ra'avyah, and R' Moshe Charif of Lviv, R' Shalom Shachna of Lublin, Maharshal II), son of R' Naftali Katz of Lublin, son of R' Yitzchak Katz of Prague (son-in-law of the Maharal of Prague)."
+                            "yi": "הגה\"צ ר' יצחק הכהן כ\"ץ מסטעפאן זצ\"ל, טאטע פונעם בעל סמיכת חכמים. ער איז געווען אן איידעם ביי ר' יהודה וואהל קצנלבויגן בן ר' שאול וואהל מבריסק (מגזע ר' שמואל יהודה, המהר\"ם מפדובה, מהר\"י מינץ און ראבי\"ה), און אויך פארבונדן צו ר' מנחם מענדל מרגליות, ר' משה חריף מלבוב, ר' שלום שכנא מלובלין און מהרש\"ל השני (עמוד 4-6 אין זכרון-בוך).",
+                            "en": "R' Yitzchak HaKohen Katz of Stepan zt\"l, father of the Baal Semichas Chachamim. He married into the lines of R' Yehuda Wahl Katzenellenbogen ben R' Shaul Wahl of Brisk (Maharam Padua, Mahari Mintz, Ra'avyah), and also connects to R' Menachem Mendel Margolies, R' Moshe Charif of Lviv, R' Shalom Shachna of Lublin, and Maharshal II (Memorial Book pp. 4-6)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "w_nk",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ ר' נפתלי הכהן כ\"ץ מלובלין זצ\"ל",
+                          "en": "★ R' Naftali HaKohen Katz of Lublin zt\"l"
+                        },
+                        "tag": {
+                          "yi": "לובלין",
+                          "en": "Lublin"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון ר' יצחק כ\"ץ מסטעפאן זצ\"ל",
+                            "en": "Father of R' Yitzchak Katz of Stepan zt\"l"
+                          },
+                          "story": {
+                            "yi": "הגה\"צ ר' נפתלי הכהן כ\"ץ מלובלין זצ\"ל, טאטע פון ר' יצחק כ\"ץ מסטעפאן און זיידע פונעם בעל סמיכת חכמים, וועלכער הייסט נאך אים (עמוד 4-6 אין זכרון-בוך).",
+                            "en": "R' Naftali HaKohen Katz of Lublin zt\"l, father of R' Yitzchak Katz of Stepan and grandfather of the Baal Semichas Chachamim, who was named after him (Memorial Book pp. 4-6)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "w_yp",
+                        "name": {
+                          "yi": "ר' יצחק הכהן כ\"ץ מפראג זצ\"ל",
+                          "en": "R' Yitzchak HaKohen Katz of Prague zt\"l"
+                        },
+                        "tag": {
+                          "yi": "פראג · איידעם פונעם מהר\"ל",
+                          "en": "Prague · Son-in-law of Maharal"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון ר' נפתלי כ\"ץ מלובלין · איידעם פונעם מהר\"ל מפראג",
+                            "en": "Father of R' Naftali Katz of Lublin · Son-in-law of the Maharal of Prague"
+                          },
+                          "story": {
+                            "yi": "הגה\"צ ר' יצחק הכהן כ\"ץ מפראג זצ\"ל, טאטע פון ר' נפתלי כ\"ץ מלובלין און איידעם פונעם מהר\"ל מפראג זי\"ע (עמוד 4-6 אין זכרון-בוך).",
+                            "en": "R' Yitzchak HaKohen Katz of Prague zt\"l, father of R' Naftali Katz of Lublin and son-in-law of the Maharal of Prague zt\"l (Memorial Book pp. 4-6)."
                           }
                         }
                       }
@@ -3059,37 +3229,68 @@
                       }
                     },
                     {
-                      "node": {
-                        "key": "w_rema",
-                        "tzadik": true,
-                        "gold": true,
-                        "name": {
-                          "yi": "★ רבינו הרמ\"א און ★ הש\"ך זצ\"ל",
-                          "en": "★ The Rema & ★ The Shach zt\"l"
+                      "pair": [
+                        {
+                          "key": "w_rema",
+                          "tzadik": true,
+                          "name": {
+                            "yi": "★ רבינו הרמ\"א (ר' משה איסרליס זצ\"ל)",
+                            "en": "★ The Rema (R' Moshe Isserles zt\"l)"
+                          },
+                          "tag": {
+                            "yi": "קראקא · 1530-1572",
+                            "en": "Krakow · 1530-1572"
+                          },
+                          "detail": {
+                            "role": {
+                              "yi": "פוסק פון גאנץ אשכנז",
+                              "en": "Halachic Authority of Ashkenaz"
+                            },
+                            "dates": {
+                              "yi": "1530-1572",
+                              "en": "1530-1572"
+                            },
+                            "town": {
+                              "yi": "קראקא, פוילן",
+                              "en": "Krakow, Poland"
+                            },
+                            "story": {
+                              "yi": "רבינו משה איסרליס (הרמ\"א זצ\"ל), פוסק פון גאנץ אשכנז אין קראקא (דא געזען די רמ\"א שול געבויט אין 1553). די וועבער משפחה פארבינדט זיך צום רמ\"א דורך עטלעכע צווייגן: ר' אפרים וועבער, ר' מרדכי קליין, ר' שמחה בונם מייזליס, און דורך דער ראפופרט קייט.",
+                              "en": "R' Moshe Isserles (the Rema zt\"l, 1530-1572), Halachic authority of Ashkenaz in Krakow (Rema Synagogue built 1553 pictured). The Weber line connects to the Rema through multiple branches: R' Ephraim Weber, R' Mordechai Klein, R' Simcha Bunem Meisels, and the Rapoport chain."
+                            }
+                          }
                         },
-                        "tag": {
-                          "yi": "קראקא · 1530-1662",
-                          "en": "Krakow · 1530-1662"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "עמודי ההלכה באשכנז",
-                            "en": "Pillars of Ashkenazi Halacha"
+                        {
+                          "key": "w_shach",
+                          "tzadik": true,
+                          "name": {
+                            "yi": "★ הש\"ך (ר' שבתי הכהן זצ\"ל)",
+                            "en": "★ The Shach (R' Shabsai HaKohen zt\"l)"
                           },
-                          "dates": {
-                            "yi": "1530-1572 (רמ\"א) · 1621-1662 (ש\"ך)",
-                            "en": "1530-1572 (Rema) · 1621-1662 (Shach)"
+                          "tag": {
+                            "yi": "ווילנע · האלעשוי · 1621-1662",
+                            "en": "Vilna · Holesov · 1621-1662"
                           },
-                          "town": {
-                            "yi": "קראקא, פוילן און האלעשוי",
-                            "en": "Krakow, Poland & Holesov"
-                          },
-                          "story": {
-                            "yi": "רבינו משה איסרליס (הרמ\"א זצ\"ל), פוסק פון גאנץ אשכנז אין קראקא (דא געזען די רמ\"א שול געבויט אין 1553), און דער הייליגער ש\"ך (ר' שבתי הכהן). די וועבער משפחה פארבינדט זיך צום רמ\"א דורך עטלעכע צווייגן: ר' אפרים וועבער, ר' מרדכי קליין, ר' שמחה בונם מייזליס, און דורך דער ראפופרט קייט.",
-                            "en": "R' Moshe Isserles (the Rema zt\"l, 1530-1572), Halachic authority of Ashkenaz in Krakow (Rema Synagogue built 1553 pictured), and the Shach (R' Shabsai HaKohen, 1621-1662). The Weber line connects to the Rema through multiple branches: R' Ephraim Weber, R' Mordechai Klein, R' Simcha Bunem Meisels, and the Rapoport chain."
+                          "detail": {
+                            "role": {
+                              "yi": "בעל השפתי כהן על שולחן ערוך",
+                              "en": "Author of Sifsei Kohen on Shulchan Aruch"
+                            },
+                            "dates": {
+                              "yi": "1621-1662",
+                              "en": "1621-1662"
+                            },
+                            "town": {
+                              "yi": "ווילנע און האלעשוי",
+                              "en": "Vilna & Holesov"
+                            },
+                            "story": {
+                              "yi": "הגה\"ק ר' שבתי הכהן (הש\"ך זצ\"ל, 1621-1662), מחבר ספר שפתי כהן על יורה דעה וחושן משפט, פון די גרויסע עמודי ההלכה אין אשכנז, פארבונדן צו דער וועבער און ראפופרט קייט.",
+                              "en": "R' Shabsai HaKohen (the Shach zt\"l, 1621-1662), author of Sifsei Kohen on Yoreh Deah and Choshen Mishpat, one of the great pillars of Ashkenazi Halacha, connected to the Weber and Rapoport lineage."
+                            }
                           }
                         }
-                      }
+                      ]
                     },
                     {
                       "node": {
@@ -3308,25 +3509,48 @@
                 "node": {
                   "key": "b5",
                   "name": {
-                    "yi": "ר' חיים יעקב ז\"ל און ר' ליפמאן מאיהעל ז\"ל",
-                    "en": "R' Chaim Yaakov z\"l & R' Lipman of Ujhel z\"l"
+                    "yi": "ר' חיים יעקב ליכטמאן ז\"ל",
+                    "en": "R' Chaim Yaakov Lichtman z\"l"
                   },
                   "tag": {
-                    "yi": "פארשריבן אויף ברכה איידל'ס מצבה",
-                    "en": "On Bracha Eidel's matzeiva"
+                    "yi": "תלמיד פונעם ייטב לב",
+                    "en": "Talmid of Yetev Lev"
                   },
                   "detail": {
                     "role": {
-                      "yi": "זיידע און עלטער-זיידע פון ברכה איידל ברייער",
-                      "en": "Grandfather & great-grandfather of Bracha Eidel Breier"
+                      "yi": "טאטע פון ר' ראובן אליעזר ליפמאן ליכטמאן · זיידע פון ברכה איידל ברייער",
+                      "en": "Father of R' Reuven Eliezer Lipman Lichtman · Grandfather of Bracha Eidel Breier"
+                    },
+                    "story": {
+                      "yi": "ר' חיים יעקב הלוי ליכטמאן ז\"ל, פארשריבן אויף ברכה איידל ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10464) אלס איר זיידע און א תלמיד פונעם ייטב לב מסיגוט.",
+                      "en": "R' Chaim Yaakov HaLevi Lichtman z\"l, recorded on Bracha Eidel Breier's matzeiva in the Satmar cemetery in New Jersey (#10464) as her grandfather and a talmid of the Yetev Lev of Sighet."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "b6",
+                  "name": {
+                    "yi": "ר' ליפמאן מאיהעל ז\"ל",
+                    "en": "R' Lipman of Ujhel z\"l"
+                  },
+                  "tag": {
+                    "yi": "תלמיד פונעם ישמח משה און בני יששכר",
+                    "en": "Talmid of Yismach Moshe & Bnei Yissaschar"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "טאטע פון ר' חיים יעקב ליכטמאן · עלטער-זיידע פון ברכה איידל ברייער",
+                      "en": "Father of R' Chaim Yaakov Lichtman · Great-grandfather of Bracha Eidel Breier"
                     },
                     "town": {
                       "yi": "איהעל (אונגארן)",
                       "en": "Ujhely (Hungary)"
                     },
                     "story": {
-                      "yi": "אויף ברכה איידל ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10464) ווערט פארשריבן איר טאטע ר' ראובן אליעזר ליפמאן הלוי, איר זיידע ר' חיים יעקב, א תלמיד פונעם ייטב לב מסיגוט, און איר עלטער זיידע ר' ליפמאן פון אוהעל, וואס איז געווען פון די גדולי תלמידי וחסידי פונעם הייליגן ישמח משה (ר' משה טייטלבוים מאיהעל, 1759-1841) און פונעם הייליגן בני יששכר (ר' צבי אלימלך מדינאוו, 1783-1841).",
-                      "en": "Bracha Eidel Breier's matzeiva in the Satmar cemetery in New Jersey (#10464) records her father R' Reuven Eliezer Lipman HaLevi, her grandfather R' Chaim Yaakov, a talmid of the Yetev Lev of Sighet, and her great-grandfather R' Lipman of Ujhel, who was one of the great talmidim and chassidim of the Yismach Moshe (R' Moshe Teitelbaum of Ujhely, 1759-1841) and the Bnei Yissaschar (R' Tzvi Elimelech of Dinov, 1783-1841)."
+                      "yi": "ר' ליפמאן פון אוהעל ז\"ל, פארשריבן אויף ברכה איידל ברייער'ס מצבה (#10464) אלס איר עלטער-זיידע. ער איז געווען פון די גדולי תלמידי וחסידי פונעם הייליגן ישמח משה (ר' משה טייטלבוים מאיהעל, 1759-1841) און פונעם הייליגן בני יששכר (ר' צבי אלימלך מדינאוו, 1783-1841).",
+                      "en": "R' Lipman of Ujhel z\"l, recorded on Bracha Eidel Breier's matzeiva (#10464) as her great-grandfather. He was one of the great talmidim and chassidim of the Yismach Moshe (R' Moshe Teitelbaum of Ujhely, 1759-1841) and the Bnei Yissaschar (R' Tzvi Elimelech of Dinov, 1783-1841)."
                     }
                   }
                 }

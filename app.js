@@ -312,7 +312,8 @@
     "people": [
       "bracha-eidel-breier",
       "b4b",
-      "b5"
+      "b5",
+      "b6"
     ],
     "title": {
       "yi": "מצבה: מרת ברכה איידל ברייער ע\"ה",
@@ -452,7 +453,7 @@
     "kind": "portraits",
     "src": "./photos/asher-zabel.jpg",
     "people": [
-      "w_ys"
+      "w_zab"
     ],
     "title": {
       "yi": "ר' אשר זאבעל ז\"ל",
@@ -612,6 +613,7 @@
     "ruchel-weber": pic("ruchel-weber.jpg", "רחל וועבער (טעללער) ע\"ה", "Ruchel Weber (Teller) a\"h"),
     "w2b": pic("ruchel-weber.jpg", "רחל וועבער (טעללער) ע\"ה", "Ruchel Weber (Teller) a\"h"),
     "w_ys": pic("av-yisrael-weber-bekescsaba.jpg", "ר' ישראל וועבער ז\"ל", "R' Yisrael Weber z\"l"),
+    "w_zab": pic("av-asher-zabel.jpg", "ר' אשר זאבעל ז\"ל", "R' Asher Zabel z\"l"),
     "moshe-breier": pic("av-moshe-breier-portrait.jpg", "ר' משה ברייער ז\"ל", "R' Moshe Breier z\"l"),
     "b3a": pic("av-moshe-breier-portrait.jpg", "ר' משה ברייער ז\"ל", "R' Moshe Breier z\"l"),
     "bracha-eidel-breier": pic("av-bracha-eidel-breier-portrait.jpg", "ברכה איידל ברייער (ליכטמאן) ע\"ה", "Bracha Eidel Breier (Lichtman) a\"h"),
@@ -2480,6 +2482,19 @@
       }
     }
   ],
+  "b6": [
+    {
+      "src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg",
+      "title": {
+        "yi": "מצבה: מרת ברכה איידל ברייער ע\"ה",
+        "en": "Matzeiva: Bracha Eidel Breier a\"h"
+      },
+      "sub": {
+        "yi": "סאטמארער בית החיים, ניו דזשערזי (#10464), ט' ניסן תשמ\"ט",
+        "en": "Satmar cemetery, New Jersey (#10464), 9 Nissan 5749"
+      }
+    }
+  ],
   "e_ap": [
     {
       "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg",
@@ -2550,7 +2565,9 @@
         "yi": "פון דעם אייזדארפער ספר זכרון",
         "en": "From the Eisdorfer memorial booklet"
       }
-    },
+    }
+  ],
+  "w_zab": [
     {
       "src": "./photos/asher-zabel.jpg",
       "title": {
@@ -3019,7 +3036,154 @@
     }
   }
 };
-  var EXTRA_NAME_LINKS = [];
+  var EXTRA_NAME_LINKS = [
+  [
+    "e_km",
+    [
+      "R' Kalonymus Meir Eisdorfer",
+      "R' Kalonymus Meir of Yulnitza",
+      "R' Kalonymus Meir",
+      "ר' קלונימוס מאיר אייזדארפער",
+      "ר' קלונימוס מאיר מיולניצא",
+      "ר' קלונימוס מאיר"
+    ]
+  ],
+  [
+    "e_et",
+    [
+      "R' Eliyahu Tzvi Eisdorfer",
+      "R' Eliyahu Tzvi",
+      "ר' אליהו צבי אייזדארפער",
+      "ר' אליהו צבי"
+    ]
+  ],
+  [
+    "e_na",
+    [
+      "R' Nosson Avraham Eisdorfer",
+      "R' Nosson Avraham",
+      "ר' נתן אברהם אייזדארפער",
+      "ר' נתן אברהם"
+    ]
+  ],
+  [
+    "w_ys",
+    [
+      "R' Yisrael & Genendel Weber",
+      "ר' ישראל און גענענדל וועבער",
+      "R' Yisrael Weber",
+      "ר' ישראל וועבער"
+    ]
+  ],
+  [
+    "w_zab",
+    [
+      "R' Asher Zabel z\"l",
+      "R' Asher Zabel",
+      "ר' אשר זאבעל ז\"ל",
+      "ר' אשר זאבעל"
+    ]
+  ],
+  [
+    "w_yos",
+    [
+      "R' Yosef Weber z\"l",
+      "R' Yosef Weber",
+      "ר' יוסף וועבער ז\"ל",
+      "ר' יוסף וועבער"
+    ]
+  ],
+  [
+    "w_shm",
+    [
+      "R' Shmuel Weber z\"l",
+      "R' Shmuel Weber",
+      "ר' שמואל וועבער ז\"ל",
+      "ר' שמואל וועבער"
+    ]
+  ],
+  [
+    "w_eph",
+    [
+      "R' Ephraim Weber z\"l",
+      "R' Ephraim Weber",
+      "ר' אפרים וועבער ז\"ל",
+      "ר' אפרים וועבער"
+    ]
+  ],
+  [
+    "w_ys2",
+    [
+      "R' Yitzchak HaKohen Katz of Stepan",
+      "R' Yitzchak Katz of Stepan",
+      "ר' יצחק הכהן כ\"ץ מסטעפאן",
+      "ר' יצחק כ\"ץ מסטעפאן"
+    ]
+  ],
+  [
+    "w_nk",
+    [
+      "R' Naftali HaKohen Katz of Lublin",
+      "R' Naftali Katz of Lublin",
+      "ר' נפתלי הכהן כ\"ץ מלובלין",
+      "ר' נפתלי כ\"ץ מלובלין"
+    ]
+  ],
+  [
+    "w_yp",
+    [
+      "R' Yitzchak HaKohen Katz of Prague",
+      "R' Yitzchak Katz of Prague",
+      "R' Yitzchak Katz",
+      "ר' יצחק הכהן כ\"ץ מפראג",
+      "ר' יצחק כ\"ץ מפראג",
+      "ר' יצחק מפראג"
+    ]
+  ],
+  [
+    "w_rema",
+    [
+      "The Rema",
+      "the Rema",
+      "Rema",
+      "רבינו הרמ\"א",
+      "דער רמ\"א",
+      "הרמ\"א",
+      "רמ\"א"
+    ]
+  ],
+  [
+    "w_shach",
+    [
+      "The Shach",
+      "the Shach",
+      "Shach",
+      "דער ש\"ך",
+      "הש\"ך",
+      "ש\"ך"
+    ]
+  ],
+  [
+    "b5",
+    [
+      "R' Chaim Yaakov HaLevi Lichtman",
+      "R' Chaim Yaakov Lichtman",
+      "R' Chaim Yaakov",
+      "ר' חיים יעקב הלוי ליכטמאן",
+      "ר' חיים יעקב ליכטמאן",
+      "ר' חיים יעקב"
+    ]
+  ],
+  [
+    "b6",
+    [
+      "R' Lipman of Ujhel",
+      "R' Lipman of Ujhely",
+      "ר' ליפמאן מאיהעל",
+      "ר' ליפמאן פון אוהעל"
+    ]
+  ]
+];
   var NAME_INDEX = null;
   function nameIndex() {
     if (NAME_INDEX) return NAME_INDEX;
@@ -3462,8 +3626,24 @@
     ]
   },
   "e_km": {
+    "parents": [
+      "e_et"
+    ],
     "children": [
       "e_ap"
+    ]
+  },
+  "e_et": {
+    "parents": [
+      "e_na"
+    ],
+    "children": [
+      "e_km"
+    ]
+  },
+  "e_na": {
+    "children": [
+      "e_et"
     ]
   },
   "e_ros": {
@@ -3548,15 +3728,40 @@
   },
   "w_ys": {
     "parents": [
-      "w_yos"
+      "w_yos",
+      "w_zab"
     ],
     "children": [
       "avraham-yuda-weber"
     ]
   },
-  "w_yos": {
+  "w_zab": {
     "children": [
       "w_ys"
+    ]
+  },
+  "w_yos": {
+    "parents": [
+      "w_shm"
+    ],
+    "children": [
+      "w_ys"
+    ]
+  },
+  "w_shm": {
+    "parents": [
+      "w_eph"
+    ],
+    "children": [
+      "w_yos"
+    ]
+  },
+  "w_eph": {
+    "parents": [
+      "w_rema"
+    ],
+    "children": [
+      "w_shm"
     ]
   },
   "w_ymt": {
@@ -3631,18 +3836,34 @@
   },
   "w_ys2": {
     "parents": [
-      "w_mah"
+      "w_nk"
     ],
     "children": [
       "w_sc"
     ]
   },
-  "w_mah": {
+  "w_nk": {
     "parents": [
-      "w_rema"
+      "w_yp"
     ],
     "children": [
       "w_ys2"
+    ]
+  },
+  "w_yp": {
+    "parents": [
+      "w_mah"
+    ],
+    "children": [
+      "w_nk"
+    ]
+  },
+  "w_mah": {
+    "parents": [
+      "w_rashi"
+    ],
+    "children": [
+      "w_yp"
     ]
   },
   "w_rema": {
@@ -3650,12 +3871,19 @@
       "w_rashi"
     ],
     "children": [
-      "w_mah"
+      "w_eph"
+    ]
+  },
+  "w_shach": {
+    "parents": [
+      "w_rashi"
     ]
   },
   "w_rashi": {
     "children": [
-      "w_rema"
+      "w_mah",
+      "w_rema",
+      "w_shach"
     ]
   },
   "moshe-breier": {
@@ -3688,8 +3916,16 @@
     ]
   },
   "b5": {
+    "parents": [
+      "b6"
+    ],
     "children": [
       "b4b"
+    ]
+  },
+  "b6": {
+    "children": [
+      "b5"
     ]
   },
   "chaim-waldman": {
@@ -3813,7 +4049,80 @@
     });
     return r;
   }
-  var REL_CHIP = {};
+  var REL_CHIP = {
+  "e_km>e_ap": {
+    "en": "R' Avraham Pinchas Eisdorfer הי\"ד",
+    "yi": "ר' אברהם פנחס אייזדארפער הי\"ד"
+  },
+  "e_ros>e_ap": {
+    "en": "Sheva (Rosenbaum) Eisdorfer הי\"ד",
+    "yi": "שבע (ראזענבוים) אייזדארפער הי\"ד"
+  },
+  "e_ap>e_km": {
+    "en": "R' Kalonymus Meir & Rivka (Friedman) Eisdorfer (R' Avraham Pinchas's parents)",
+    "yi": "ר' קלונימוס מאיר און רבקה (פריעדמאן) אייזדארפער (ר' אברהם פנחס'ס עלטערן)"
+  },
+  "e_ap>e_ros": {
+    "en": "R' Yeshaya Menachem Mendel & Drezil (Friedman) Rosenbaum (Sheva's parents)",
+    "yi": "ר' ישעיה מנחם מענדל און דרעזיל (פריעדמאן) ראזענבוים (שבע'ס עלטערן)"
+  },
+  "e_et>e_km": {
+    "en": "R' Kalonymus Meir Eisdorfer z\"l",
+    "yi": "ר' קלונימוס מאיר אייזדארפער ז\"ל"
+  },
+  "e5>e4": {
+    "en": "Leah (Laks) Lebovits",
+    "yi": "לאה (לאקס) לעבאוויטש"
+  },
+  "w_yos>w_ys": {
+    "en": "R' Yisrael Weber z\"l",
+    "yi": "ר' ישראל וועבער ז\"ל"
+  },
+  "w_zab>w_ys": {
+    "en": "Genendel Weber הי\"ד",
+    "yi": "גענענדל וועבער הי\"ד"
+  },
+  "w_ys>w_yos": {
+    "en": "R' Yosef Weber z\"l (R' Yisrael's father)",
+    "yi": "ר' יוסף וועבער ז\"ל (ר' ישראל'ס טאטע)"
+  },
+  "w_ys>w_zab": {
+    "en": "R' Asher Zabel z\"l (Genendel's father)",
+    "yi": "ר' אשר זאבעל ז\"ל (גענענדל'ס טאטע)"
+  },
+  "w_tel_ya>w_tel_yd": {
+    "en": "R' Yuda Dov Teller",
+    "yi": "ר' יודא דוב טעללער"
+  },
+  "w_tel2>w_rap": {
+    "en": "R' Pinchas Aryeh Rapoport (father-in-law)",
+    "yi": "ר' פנחס אריה ראפופרט (שווער)"
+  },
+  "w_rap>w_tel2": {
+    "en": "R' Yechezkel Meshulam Teller zt\"l (son-in-law)",
+    "yi": "ר' יחזקאל משולם טעללער זצ\"ל (איידעם)"
+  },
+  "w_yp>w_mah": {
+    "en": "The Maharal of Prague zt\"l (father-in-law)",
+    "yi": "המהר\"ל מפראג זי\"ע (שווער)"
+  },
+  "w_mah>w_yp": {
+    "en": "R' Yitzchak Katz of Prague zt\"l (son-in-law)",
+    "yi": "ר' יצחק כ\"ץ מפראג זצ\"ל (איידעם)"
+  },
+  "b5>b4b": {
+    "en": "R' Reuven Eliezer Lipman Lichtman z\"l",
+    "yi": "ר' ראובן אליעזר ליפמאן ליכטמאן ז\"ל"
+  },
+  "yosef-greenbaum>zalmen-leib-waldman": {
+    "en": "Chaya Perel (Greenbaum) Waldman הי\"ד",
+    "yi": "חיה פערל (גרינבוים) וואלדמאן הי\"ד"
+  },
+  "mordechai-grunbaum>yosef-greenbaum": {
+    "en": "R' Yosef Greenbaum z\"l",
+    "yi": "ר' יוסף גרינבוים ז\"ל"
+  }
+};
   function chipLabel(id) {
     var s0 = personLabel(id).replace(/^★\s*/, "");
     return s0;
