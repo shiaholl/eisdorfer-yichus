@@ -1570,7 +1570,7 @@
         "img": "./photos/mordechai-yoely-eisdorfer.jpg?v=2"
       },
       {
-        "yi": "יטי",
+        "yi": "יוטע",
         "en": "Yitty",
         "img": "./photos/yitty-yoely-eisdorfer.jpg?v=2"
       },
