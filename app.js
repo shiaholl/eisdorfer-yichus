@@ -631,7 +631,6 @@
   var MODERN_SRC = ["./photos/yides-hollender.jpg","./photos/shia-hollender.jpg","./photos/moshe-dov-eisdorfer.jpg","./photos/esther-perl-eisdorfer.jpg","./photos/shmuel-yoel-eisdorfer.jpg","./photos/yaakov-yosef-eisdorfer.jpg","./photos/shimon-eisdorfer.jpg","./photos/av-shimon-eisdorfer.jpg","./photos/bracha-eidel-eisdorfer-solo.png","./photos/chanani-lipa-eisdorfer.jpg"];
   var MODERN_PORTRAIT = ["sib-bracha-eidel","sib-shmuel-yoel","sib-yaakov-yosef","sib-chanani","sib-yides","sib-shimon","moshe-dov-eisdorfer","esther-perl-eisdorfer"];
   var PARENT_PROFILE_IDS = ["moshe-dov-eisdorfer","esther-perl-eisdorfer","gp-e-1","gp-b-4"];
-  function isMatzeiva(img) { return !!(img && /matzeiva/i.test(img.src)); }
   function imageFor(id) {
     var p = person(id); if (p && p.image) return p.image;
     var s = sibling(id); if (s && s.image) return s.image;
@@ -760,20 +759,11 @@
     return '<div class="pcol" style="--b:' + COLORS[SIDE_BRANCH[side]] + '"><button class="pcard" data-open="' + pid + '" data-pid="' + pid + '">' + avatar(pid, "av-lg") + '<div class="nm">' + esc(name) + "</div></button>" + sibToggle(side) + sibList(side) + "</div>";
   }
 
-  // ---------- ASS25: mobile Tree view = desktop 4-branch board inside a pan and zoom stage ----------
+  // ---------- mobile Tree view = desktop 4-branch board inside a pan and zoom stage ----------
   function tpzMobile() { return window.innerWidth <= 767; }
   var tpz = { s: 1, x: 0, y: 0, fit: 1, key: null, bw: 1252, bh: 0, sw: 0, sh: 0 };
   var TPZ_BW = 1252;
   var tpzSuppressClick = false;
-  function tpzBar() {
-    var resetLbl = yi() ? "צוריקשטעלן" : "Reset";
-    return '<div class="tpz-bar noprint">' +
-      '<div class="zoom-ctrls" dir="ltr">' +
-        '<button type="button" class="fbtn" data-tpz="out" aria-label="' + (yi() ? "פארקלענערן" : "Zoom out") + '">−</button>' +
-        '<button type="button" class="fbtn fbtn-reset" data-tpz="reset" aria-label="' + resetLbl + '" title="' + resetLbl + '"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4.5v4.6h4.6"/></svg></button>' +
-        '<button type="button" class="fbtn" data-tpz="in" aria-label="' + (yi() ? "פארגרעסערן" : "Zoom in") + '">+</button>' +
-      "</div></div>";
-  }
   function tpzEls() { return { stage: document.getElementById("tpzStage"), board: document.querySelector("#tpzStage > .treebody") }; }
   function tpzMeasure() {
     var e = tpzEls(); if (!e.stage || !e.board) return false;
@@ -1124,28 +1114,6 @@
       '<path d="M0 -23L0 0L-5.5 0Z" class="rc-north"/><path d="M0 -23L0 0L5.5 0Z" class="rc-north2"/>' +
       '<text y="-30" class="rc-n">' + (yi() ? "צ" : "N") + '</text></g>';
   }
-  function rootsIsraelXY(lat, lng) {
-    var I = ROOTS_IL, B = ROOTS_IL_BOX;
-    var top = 8, bottom = 34;
-    var sc = Math.min((B.w - 12) / I.w, (B.h - top - bottom) / I.h);
-    var ox = B.x + (B.w - I.w * sc) / 2, oy = B.y + top + ((B.h - top - bottom) - I.h * sc) / 2;
-    return [ox + (lng - I.lon0) * I.k * I.scale * sc, oy + (I.lat1 - lat) * I.scale * sc, sc];
-  }
-  function rootsIsraelInset(showTown) {
-    var I = ROOTS_IL, B = ROOTS_IL_BOX;
-    var o = rootsIsraelXY(I.lat1, I.lon0), sc = o[2];
-    var s = '<g class="roots-il">';
-    s += '<defs><clipPath id="rootsIlClip"><rect x="' + (B.x + 3) + '" y="' + (B.y + 3) + '" width="' + (B.w - 6) + '" height="' + (B.h - 6) + '" rx="5"/></clipPath></defs>';
-    s += '<g clip-path="url(#rootsIlClip)">';
-    s += '<rect class="roots-sea" x="' + B.x + '" y="' + B.y + '" width="' + B.w + '" height="' + B.h + '"/>';
-    s += '<g transform="translate(' + o[0].toFixed(2) + ' ' + o[1].toFixed(2) + ') scale(' + sc.toFixed(4) + ')">';
-    s += '<g class="roots-land">' + I.land.map(function (d) { return '<path d="' + d + '"/>'; }).join("") + '</g>';
-    s += '<g class="roots-lakes">' + I.lakes.map(function (d) { return '<path d="' + d + '"/>'; }).join("") + '</g>';
-    s += '</g></g>';
-    s += '<rect class="roots-il-frame" x="' + B.x + '" y="' + B.y + '" width="' + B.w + '" height="' + B.h + '" rx="7"/>';
-    s += '<rect class="roots-il-frame thin" x="' + (B.x + 4) + '" y="' + (B.y + 4) + '" width="' + (B.w - 8) + '" height="' + (B.h - 8) + '" rx="5"/>';
-    return s + '</g>';
-  }
   function rootsUsTransform() {
     var U = ROOTS_US, B = rootsUsBox();
     var top = 8, bottom = rootsNarrowView() ? 30 : 34;
@@ -1254,18 +1222,6 @@
     var act = state.town === tw.id;
     return '<button type="button" class="rp-chip' + (star ? " star" : "") + (act ? " active" : "") + '" data-place="' + tw.id + '" data-marker="' + tw.id + '" style="--c:' + townColor(tw.id) + '" aria-pressed="' + act + '">' +
       '<span class="rp-cdot" aria-hidden="true"></span><span class="rp-ctext"><b>' + esc(t(MAP_SHORT[tw.id])) + '</b><small>' + esc(t(MAP_LINE[tw.id])) + '</small></span></button>';
-  }
-  function rootsAwayHtml(towns) {
-    var groups = [
-      { k: "america", yi: "ניו יארק", en: "New York", order: ["kiryas-yoel", "monsey", "williamsburg"] }
-    ];
-    var h = groups.map(function (g) {
-      var list = towns.filter(function (tw) { return MAP_REGION[tw.id] === g.k; });
-      if (!list.length) return "";
-      list.sort(function (a, b) { var ia = g.order.indexOf(a.id), ib = g.order.indexOf(b.id); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
-      return '<section class="roots-away roots-away-' + g.k + '"><h2 class="roots-away-title">' + esc(yi() ? g.yi : g.en) + '</h2><div class="rp-chips">' + list.map(rootsChipHtml).join("") + '</div></section>';
-    }).join("");
-    return h ? '<div class="roots-aways">' + h + '</div>' : "";
   }
   function drawRootsMap(towns) {
     markers = {};
@@ -2039,7 +1995,7 @@
     {
       "src": "./photos/r-berl-eisdorfer-in-shop.jpg",
       "title": {
-        "yi": "זיידע ר' בערל אין געשעפט מיט זיין שוואגער אהרן שמואל שמולאוויטש",
+        "yi": "זיידע ר' בערל אין געשעפט מיט זיין שוואגער אהרן שמואל שמולעוויטש",
         "en": "Zeide R' Berl in the shop with his brother-in-law Aharon Shmuel Shmulevitz"
       }
     },
@@ -2761,7 +2717,7 @@
   [
     "mordechai-grunbaum",
     [
-      "מרדכי (מארצעל) ז\"ל און פערל (פרידלענדער) גרינבוים ע\"ה",
+      "מרדכי (מארצעל) ז\"ל און פערל (פריעדלענדער) גרינבוים ע\"ה",
       "מרדכי (מארצעל) גרינבוים",
       "Mordechai (Marczell) z\"l & Perel (Friedlander) Grünbaum a\"h",
       "Mordechai (Marczell) Grünbaum"
@@ -2907,64 +2863,20 @@
     return true;
   }
   // Context rules for names shared by two people on the site
-  function yaakovZalmanFix(text, a, b) {
-    var before = text.slice(Math.max(0, a - 30), a), after = text.slice(b, b + 20);
-    if (/(^|\s)(ben|בן)\s+$/.test(before)) return "h_yz0";
-    if (/^\s+of Rahov/.test(after) || /^\s+פון ראחאוו/.test(after)) return "h_yz0";
-    if (/generations back to\s+$/.test(before) || /דורות ביז\s+$/.test(before)) return "h_yz0";
-    return null;
-  }
   function yachetFix(text, a, b) {
-    var after = text.slice(b, b + 90);
-    if (/^\s*\(?Mann|^\s*\(?מאן/.test(after)) return "w_ymt";
-    if (/^['’]s parents|^'ס עלטערן|^’ס עלטערן/.test(after) && /Mann|מאן/.test(after)) return "w_ymt";
-    if (/^\s+and R' Yechezkel|^\s+און ר' יחזקאל/.test(after)) return "w_ymt";
-    return null;
-  }
-  function frimetFix(text, a, b) {
-    var before = text.slice(Math.max(0, a - 20), a);
-    if (/Roza\s+$|ראזא\s+$/.test(before)) return "yosef-greenbaum";
-    if (/mother's name\s+$|שם אמה\s+$/.test(before)) return "h4b-g";
-    return null;
-  }
-  function mordechaiTzviFix(text, a, b) {
-    var after = text.slice(b, b + 30);
-    if (/^,\s*R' Avraham David Laks|^,\s*ר' אברהם דוד לאקס/.test(after)) return "h5b";
-    return null;
-  }
-  function yisraelMosheFix(text, a, b) {
-    var before = text.slice(Math.max(0, a - 40), a), after = text.slice(b, b + 16);
-    if (/^\s+Hollender|^\s+האללענדער/.test(after)) return null;
-    if (/(Steinberger|שטיינבערגער)\s+(ben|בן)\s+$/.test(before)) return "z6b";
-    if (/(Avraham Tzvi|אברהם צבי)\s+(ben|בן)\s+$/.test(before)) return "z6b";
-    return null;
-  }
-  function sarahHollenderFix(text, a, b) {
-    var before = text.slice(Math.max(0, a - 30), a);
-    if (/great-granddaughter\s+$/.test(before) || /אור-אייניקל\s+$/.test(before)) return "sib-sarah";
-    return null;
+    var after = text.slice(b), before = text.slice(Math.max(0, a - 14), a);
+    if (/^\s*(?:\(Mann\)|\(מאן\)|Teller|טעללער)/.test(after)) return "w_ymt";
+    if (/(?:Bubby|באבע)\s+$/.test(before) || /^\s*(?:Eisdorfer|אייזדארפער|\(Weber\)|\(וועבער\))/.test(after)) return "yachet-eisdorfer";
+    return "yachet-eisdorfer";
   }
   function dovFix(text, a, b) {
-    var before = text.slice(Math.max(0, a - 12), a);
-    if (/(^|\s)(bas|בת)\s+$/.test(before)) return "skip";
-    return null;
-  }
-  function chanaFeigaYiFix(text, a, b) {
-    var before = text.slice(Math.max(0, a - 30), a), after = text.slice(b, b + 14);
-    if (/^\s+האללענדער/.test(after)) return "chana-faiga-hollender";
-    if (/עלטער-באבע\s+$/.test(before)) return "z4b";
-    if (/אליעזר זאב און\s+$/.test(before)) return "z4b";
-    if (/^\s+איז געבוירן/.test(after)) return "z4b";
+    var after = text.slice(b);
+    if (/^\s*(?:\(Berl|\(בערל|Eisdorfer|אייזדארפער|הי\"ד|Hy\"d)/.test(after)) return "dov-eisdorfer";
     return null;
   }
   var LINK_FIX = {};
-  ["R' Yaakov Zalman Hollender", "R' Yaakov Zalman", "ר' יעקב זלמן האללענדער", "ר' יעקב זלמן"].forEach(function (p) { LINK_FIX[p] = yaakovZalmanFix; });
-  ["Frimet", "פרומעט"].forEach(function (p) { LINK_FIX[p] = frimetFix; });
-  LINK_FIX["R' Mordechai Tzvi"] = mordechaiTzviFix;
-  ["R' Yisrael Moshe", "ר' ישראל משה"].forEach(function (p) { LINK_FIX[p] = yisraelMosheFix; });
-  ["Sarah Hollender", "שרה האללענדער"].forEach(function (p) { LINK_FIX[p] = sarahHollenderFix; });
-  LINK_FIX["חנה פייגא"] = chanaFeigaYiFix;
-  LINK_FIX["Chana Feiga"] = function () { return "z4b"; };
+  ["Yachet", "יכט"].forEach(function (p) { LINK_FIX[p] = yachetFix; });
+  ["R' Dov", "ר' דוב"].forEach(function (p) { LINK_FIX[p] = dovFix; });
   var EXTRA_PEOPLE = {
   "leah-klein": {
     "id": "leah-klein",
@@ -3324,7 +3236,7 @@
     return items;
   }
   function t2(b) { return b ? (b.yi || "") + " " + (b.en || "") : ""; }
-  // ASS72: the parents' sibling-list ids and the old combined Shia & Yides card all open the one canonical card
+  // the parents' sibling-list ids and the old combined Shia & Yides card all open the one canonical card
   var ID_ALIAS = {"gp-e-1":"moshe-dov-eisdorfer","gp-b-4":"esther-perl-eisdorfer"};
   function canon(id) {
     if (ID_ALIAS[id]) return ID_ALIAS[id];
@@ -3906,7 +3818,7 @@
     return s0;
   }
   function relChipText(from, to) { var o = REL_CHIP[from + ">" + to]; return o ? t(o) : chipLabel(to); }
-  // ASS75: parent cards show every known child: the direct-line child plus that child's brothers and sisters.
+  // parent cards show every known child: the direct-line child plus that child's brothers and sisters.
   var REL_ARROW_DOWN = '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   function cardSiblingGroups(id) {
     var p = person(id);
@@ -4218,7 +4130,7 @@
     if (e.target.closest(".sheet-back")) { sheetBack(); return; }
     var pl = e.target.closest("[data-open]");
     if (pl && pl.classList.contains("plink")) {
-      // ASS67: an inline name inside an open pop-up walks there (with Back); a name inside a clickable row (Dates) opens it directly
+      // an inline name inside an open pop-up walks there (with Back); a name inside a clickable row (Dates) opens it directly
       if (pl.classList.contains("inline-person")) {
         e.preventDefault(); e.stopPropagation();
         var ovI = document.getElementById("overlay");
@@ -4303,7 +4215,7 @@
     if (!lb.hidden && e.key === "ArrowRight") stepLb(1);
   });
 
-  // ---------- ASS43: Dates tab (yahrzeits and birthdays, by the Hebrew calendar) ----------
+  // ---------- Dates tab (yahrzeits and birthdays, by the Hebrew calendar) ----------
   var DATE_EVENTS = [
   {
     "type": "yahrzeit",
@@ -4822,7 +4734,7 @@
     }
   }
 ];
-  // ---------- ASS44: Dates tab grouped by steady Hebrew months (Tishrei to Elul), no Gregorian months, no ages ----------
+  // ---------- Dates tab grouped by steady Hebrew months (Tishrei to Elul), no Gregorian months, no ages ----------
   var HEB_MONTH_ORDER = [
     { keys: ["Tishrei"], yi: "תשרי", en: "Tishrei" },
     { keys: ["Cheshvan", "Heshvan"], yi: "חשון", en: "Cheshvan" },
