@@ -4145,7 +4145,7 @@
     return null;
   }
   // Couple cards whose siblings list belongs to only ONE spouse: those brothers and sisters are children of that spouse's parents only.
-  var SPOUSE_SIBS_OF = {};
+  var SPOUSE_SIBS_OF = { "e_ap": { parent: "e_ros" } };
   var KIDS_SKIP_PULL = {};
   var KIDS_EXTRA = {"w_man2":[{"yi":"ר' אברהם (אבריש) מאן","en":"R' Avraham (Abrish) Mann"},{"yi":"ר' חיים מאן (פרעשאוו)","en":"R' Chaim Mann (Presov)"}]};
   function kidsOf(id, childIds) {
