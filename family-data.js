@@ -2492,7 +2492,6 @@
               },
               {
                 "beside": true,
-                "stackNarrow": true,
                 "tracks": [
                   [
                     {
@@ -2810,7 +2809,6 @@
               },
               {
                 "beside": true,
-                "stackNarrow": true,
                 "tracks": [
                   [
                     {
@@ -2951,7 +2949,6 @@
               },
               {
                 "beside": true,
-                "stackNarrow": true,
                 "tracks": [
                   [
                     {
