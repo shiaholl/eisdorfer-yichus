@@ -4102,6 +4102,14 @@
     "en": "R' Yuda Dov Teller",
     "yi": "ר' יודא דוב טעללער"
   },
+  "w_tel_yd>w_ymt": {
+    "en": "R' Yechezkel Meshulam Teller הי\"ד",
+    "yi": "ר' יחזקאל משולם טעללער הי\"ד"
+  },
+  "w_man1>w_ymt": {
+    "en": "Yachet (Mann) Teller הי\"ד",
+    "yi": "יכט (מאן) טעללער הי\"ד"
+  },
   "w_tel2>w_rap": {
     "en": "R' Pinchas Aryeh Rapoport (father-in-law)",
     "yi": "ר' פנחס אריה ראפופרט (שווער)"
