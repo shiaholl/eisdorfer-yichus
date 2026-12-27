@@ -1017,6 +1017,40 @@
         "yi": "נאפקאר, אונגארן, אנטווערפן, ברוקלין",
         "en": "Napkor, Hungary, Antwerp, Brooklyn"
       },
+      "siblingsTitle": {
+        "yi": "געשוויסטער פון רחל וועבער",
+        "en": "Siblings of Ruchel Weber"
+      },
+      "siblings": [
+        {
+          "yi": "ר' משה דוד טעללער (בני ברק)",
+          "en": "R' Moshe Dovid Teller (Bnei Brak)"
+        },
+        {
+          "yi": "אברהם טעללער הי\"ד",
+          "en": "Avram Teller הי\"ד"
+        },
+        {
+          "yi": "מרים טעללער הי\"ד",
+          "en": "Miriam Teller הי\"ד"
+        },
+        {
+          "yi": "יהודה טעללער הי\"ד",
+          "en": "Yehuda Teller הי\"ד"
+        },
+        {
+          "yi": "דוב בער טעללער הי\"ד",
+          "en": "Dov Ber Teller הי\"ד"
+        },
+        {
+          "yi": "יעטא אסתר טעללער הי\"ד",
+          "en": "Yetta Esther Teller הי\"ד"
+        },
+        {
+          "yi": "חנה לאה טעללער הי\"ד",
+          "en": "Chana Leah Teller הי\"ד"
+        }
+      ],
       "story": {
         "yi": "פון אירע געשוויסטער האט איר ברודער ר' משה דוד טעללער איבערגעלעבט און געוואוינט אויף רחוב רמב\"ם 4 אין בני ברק, און זעקס פון אירע געשוויסטער זענען אומגעקומען אין אוישוויץ. אויף איר מצבה שטייט \"בת מוה\"ר יחזקאל משולם טעללער ז\"ל מק\"ק קאלוב - נאפקאר\".",
         "en": "Of her siblings, her brother R' Moshe Dovid Teller survived and lived on Rechov Rambam 4 in Bnei Brak, while six of her siblings perished in Auschwitz. Her matzeiva calls her \"בת מוה\"ר יחזקאל משולם טעללער ז\"ל מק\"ק קאלוב - נאפקאר\", daughter of R' Yechezkel Meshulam Teller of Kalov - Napkor."
@@ -1092,6 +1126,12 @@
         "yi": "סיגעט, אונגארן, ניו יארק",
         "en": "Sighet, Hungary, New York"
       },
+      "siblings": [
+        {
+          "yi": "מרדכי וואלדמאן (געבוירן 1910)",
+          "en": "Mordche Waldman (b. 1910)"
+        }
+      ],
       "story": {
         "yi": "טאטע פון חסיה פריידא תרצה ברייער (וואלדמאן), ר' שמחה וואלדמאן ז\"ל, און ישראל מאיר וואלדמאן.",
         "en": "Father of Chasya Freida Tirtza Breier (Waldman), R' Simcha Waldman z\"l, and Yisrael Meir Waldman."
@@ -2173,7 +2213,7 @@
       "src": "./photos/yachet-with-father-avraham-yuda-weber.jpg",
       "ratio": "1600/1067",
       "people": [
-        "weber-yichus",
+        "avraham-yuda-weber",
         "yachet-eisdorfer"
       ],
       "title": {
@@ -2210,7 +2250,7 @@
       "ratio": "672/666",
       "people": [
         "shlomo-zev-breuer",
-        "moshe-bracha-breuer"
+        "moshe-breier"
       ],
       "title": {
         "yi": "חתן ר' שלמה ברייער",
@@ -2231,7 +2271,7 @@
       "src": "./photos/moshe-dov-eisdorfer-with-avrum-yitzchok.jpg",
       "ratio": "1200/1600",
       "people": [
-        "avrum-yitzchok"
+        "moshe-dov-eisdorfer"
       ],
       "title": {
         "yi": "ר' משה דוב אייזדארפער מיט אברהם יצחק",
@@ -2248,7 +2288,7 @@
       "src": "./photos/bracha-eidel-breier-booklet-page.jpg",
       "ratio": "1525/2001",
       "people": [
-        "moshe-bracha-breuer"
+        "bracha-eidel-breier"
       ],
       "title": {
         "yi": "ברכה איידל ברייער ע\"ה, זייט פון ספר זכרון",
@@ -2265,7 +2305,7 @@
       "src": "./photos/bracha-eidel-and-feiga-booklet-page.jpg",
       "ratio": "1477/2009",
       "people": [
-        "moshe-bracha-breuer",
+        "bracha-eidel-breier",
         "b4b"
       ],
       "title": {
@@ -2283,7 +2323,7 @@
       "src": "./photos/moshe-breier-booklet-page.jpg",
       "ratio": "1941/1463",
       "people": [
-        "moshe-bracha-breuer"
+        "moshe-breier"
       ],
       "title": {
         "yi": "ר' משה ברייער ז\"ל, זייט פון ספר זכרון",
@@ -2321,7 +2361,7 @@
       "src": "./photos/matzeiva-ruchel-weber.jpg",
       "ratio": "1110/1400",
       "people": [
-        "weber-yichus"
+        "ruchel-weber"
       ],
       "title": {
         "yi": "מצבה: רחל וועבער (טעללער) ע\"ה",

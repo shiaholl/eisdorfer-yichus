@@ -4050,6 +4050,14 @@
     return r;
   }
   var REL_CHIP = {
+  "w_man2>w_man1": {
+    "en": "R' Menachem Tzvi HaLevi Mann הי\"ד (grandson)",
+    "yi": "ר' מנחם צבי הלוי מאן הי\"ד (אייניקל)"
+  },
+  "w_man1>w_man2": {
+    "en": "R' Yaakov Dov & Malka Mann (grandparents)",
+    "yi": "ר' יעקב דוב און מלכה מאן (זיידע און באבע)"
+  },
   "e_km>e_ap": {
     "en": "R' Avraham Pinchas Eisdorfer הי\"ד",
     "yi": "ר' אברהם פנחס אייזדארפער הי\"ד"
@@ -4146,7 +4154,8 @@
   }
   // Couple cards whose siblings list belongs to only ONE spouse: those brothers and sisters are children of that spouse's parents only.
   var SPOUSE_SIBS_OF = { "e_ap": { parent: "e_ros" } };
-  var KIDS_SKIP_PULL = {};
+  // The tree links R' Yaakov Dov & Malka Mann straight to their grandson; their own sons are named in the story.
+  var KIDS_SKIP_PULL = { "w_man2": true };
   var KIDS_EXTRA = {"w_man2":[{"yi":"ר' אברהם (אבריש) מאן","en":"R' Avraham (Abrish) Mann"},{"yi":"ר' חיים מאן (פרעשאוו)","en":"R' Chaim Mann (Presov)"}]};
   function kidsOf(id, childIds) {
     var out = childIds.map(function (x) { return { id: x }; });
