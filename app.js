@@ -963,7 +963,20 @@
     document.getElementById("tree").innerHTML = printTitle("tree") + h;
     var tb = document.getElementById("treebody"); if (tb) tb.className = "treebody br-" + state.branch + (tpzMobile() ? " tpz-board" : "");
     if (tpzMobile()) initTpz();
+    else centerDesktopTree();
   }
+  function centerDesktopTree() {
+    var host = document.getElementById("tree");
+    if (!host) return;
+    requestAnimationFrame(function () {
+      if (host.scrollWidth <= host.clientWidth + 2) return;
+      var top = host.querySelector(".children") || host.querySelector(".parents") || host.querySelector(".treebody");
+      if (!top) return;
+      var hr = host.getBoundingClientRect(), tr = top.getBoundingClientRect();
+      host.scrollLeft += (tr.left + tr.width / 2) - (hr.left + hr.width / 2);
+    });
+  }
+
 
   // ---------- map ----------
   var markers = {};
@@ -1740,7 +1753,7 @@
     function closeTag(o) { return (o.open || o.img) ? "</button>" : "</span>"; }
     var h = "";
     if (f.spouse) {
-      h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true">⚭</span>' + (yi() ? spouseLabelYi(id) : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
+      h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true"><svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><circle cx="9.2" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="14.8" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></span>' + (yi() ? spouseLabelYi(id) : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
     }
     if (f.children && f.children.length) {
       h += '<div class="rel-row fam-rel" data-fam="children"><div class="rel-k"><span class="rel-ico" aria-hidden="true">' + REL_ARROW_DOWN + '</span>' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</div><div class="rel-v fam-kids">' +
@@ -3346,7 +3359,7 @@
 
   var ONLINE_SOURCES = [];
   function onlineSourcesHtml() {
-    return '<section class="online-sources"><h3>' + (yi() ? "אָנליין אַרכיוו-רעקאָרדס און מקורות" : "Online Archival Records &amp; Sources") + '</h3>' +
+    return '<section class="online-sources"><h3>' + (yi() ? "אנליין ארכיוו מקורות" : "Online Archival Records &amp; Sources") + '</h3>' +
       ONLINE_SOURCES.map(function (g) {
         return '<div class="os-group"><h4>' + esc(t(g.title)) + '</h4><ul>' + g.items.map(function (x) { return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t(x)) + ' ↗</a></li>'; }).join("") + "</ul></div>";
       }).join("") + "</section>";
@@ -3384,6 +3397,7 @@
   function norm(s) { return String(s || "").toLowerCase().replace(/[֑-ׇ]/g, "").replace(/["'’‘”“()★.,]/g, " ").replace(/\s+/g, " ").trim(); }
   // Spouses of the brothers and sisters (Shia on the Eisdorfer site, Yides on the Hollender site, and the in-laws)
   // get their own small card, opened from the Spouse pill, showing their husband or wife and their children.
+  var KID_REL = {};
   (function () {
     var INLAW_CARDS = [
       {
@@ -3445,6 +3459,55 @@
       var own = { spouse: back };
       if (f.children && f.children.length) own.children = f.children;
       FAMILIES[c.card] = own;
+    });
+
+    var KID_NAMESAKES = {
+      "kid-avrum-yitzchok": {
+        yi: "הייסט נאך זיין עלטער-זיידן ר' אברהם יצחק אייזדארפער ז\"ל",
+        en: "Named after his great-grandfather R' Avraham Yitzchak Eisdorfer z\"l"
+      },
+      "kid-shloma-zev": {
+        yi: "הייסט נאך זיין עלטער-זיידן ר' שלמה זאב ברייער ז\"ל",
+        en: "Named after his great-grandfather Reb Shlomo Zev Breier z\"l"
+      }
+    };
+    Object.keys(FAMILIES).forEach(function (sibId) {
+      if (!/^sib-/.test(sibId)) return;
+      var f = FAMILIES[sibId];
+      if (!f || !f.children || !f.children.length) return;
+      var sx = sibling(sibId);
+      var info = (sx && D.SIDE_INFO[sx.side]) || { surname: { yi: "", en: "" } };
+      var p1Yi = sx ? sx.name.yi : "";
+      var p1En = sx ? (EN_EVERYDAY[sibId] || sx.name.en) : "";
+      var surYi = (sibId === "sib-yides") ? "האללענדער" : (info.surname && info.surname.yi ? info.surname.yi : "");
+      var surEn = (sibId === "sib-yides") ? "Hollender" : (info.surname && info.surname.en ? info.surname.en : "");
+      var sp = f.spouse;
+      var p2Yi = sp ? sp.yi.replace(/\s*\([^)]*\)/g, "").replace(/\s+(האללענדער|אייזדארפער|בראדי)$/, "").trim() : "";
+      var p2En = sp ? sp.en.replace(/\s*\([^)]*\)/g, "").replace(/\s+(Hollender|Eisdorfer|Brody)$/, "").trim() : "";
+      var parentIds = [sibId];
+      if (sp && sp.open) parentIds.push(sp.open);
+      var kidBranch = (sx && SIDE_BRANCH[sx.side]) || "shared";
+      var assigned = [];
+      f.children.forEach(function (c, idx) {
+        if (!c || !c.img || c.open) return;
+        var kidId = "";
+        if ((sibId === "sib-shia" || sibId === "sib-yides") && c.en === "Avrum Yitzchok") kidId = "kid-avrum-yitzchok";
+        else if ((sibId === "sib-shia" || sibId === "sib-yides") && c.en === "Shloma Zev") kidId = "kid-shloma-zev";
+        else kidId = "kid-" + sibId.replace(/^sib-/, "") + "-" + idx;
+        c.open = kidId;
+        assigned.push(kidId);
+        var fullYi = c.yi + (surYi ? " " + surYi : "");
+        var fullEn = c.en + (surEn ? " " + surEn : "");
+        var roleYi = (p1Yi && p2Yi) ? ("קינד פון " + p1Yi + " און " + p2Yi + (surYi ? " " + surYi : "")) : ("קינד פון " + p1Yi + (surYi ? " " + surYi : ""));
+        var roleEn = (p1En && p2En) ? ("Child of " + p1En + " & " + p2En + (surEn ? " " + surEn : "")) : ("Child of " + p1En + (surEn ? " " + surEn : ""));
+        var ep = { id: kidId, branch: kidBranch, name: { yi: fullYi, en: fullEn }, role: { yi: roleYi, en: roleEn } };
+        if (KID_NAMESAKES[kidId]) ep.namesake = KID_NAMESAKES[kidId];
+        EXTRA_PEOPLE[kidId] = ep;
+        if (!AVATARS[kidId]) AVATARS[kidId] = { src: c.img, full: c.full || c.img, alt: { yi: fullYi, en: fullEn }, caption: c.cap || { yi: fullYi, en: fullEn } };
+      });
+      assigned.forEach(function (kidId) {
+        KID_REL[kidId] = { parents: parentIds.slice(), siblings: assigned.filter(function (x) { return x !== kidId; }) };
+      });
     });
     Object.keys(AVATARS).forEach(function (k) { var src = AVATARS[k].src; if (!AVATAR_OWNER[src] || EN_EVERYDAY[k]) AVATAR_OWNER[src] = k; });
   })();
@@ -4083,7 +4146,7 @@
   function relOf(id) {
     id = canon(id);
     var r = { parents: [], spouse: [], children: [], siblings: [] };
-    var base = REL[id] || {};
+    var base = REL[id] || KID_REL[id] || {};
     ["parents", "spouse", "children", "siblings"].forEach(function (k) { r[k] = (base[k] || []).slice(); });
     var s = sibling(id);
     if (s) {
@@ -4262,9 +4325,9 @@
     var r = relOf(id);
     var groups = [
       ["parents", { yi: "עלטערן", en: "Parents" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 20V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'],
-      ["spouse", { yi: "מאן אדער ווייב", en: "Spouse" }, "⚭"],
+      ["spouse", { yi: "מאן אדער ווייב", en: "Spouse" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><circle cx="9.2" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="14.8" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>'],
       ["children", { yi: "קינדער", en: "Children" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'],
-      ["siblings", { yi: "געשוויסטער", en: "Siblings" }, "↔"]
+      ["siblings", { yi: "געשוויסטער", en: "Siblings" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M4 12h16M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>']
     ];
     var rows = groups.filter(function (g) { return r[g[0]].length; }).map(function (g) {
       var ids = r[g[0]];
@@ -4352,7 +4415,7 @@
     var cp = d.id ? couplePortraits(d.id) : null;
     var pav = d.id ? avatarObj(d.id) : null;
     if (pav && (MODERN_PORTRAIT.indexOf(d.id) >= 0 || !img)) img = pav;
-    function hav(a, cap) { return '<span class="av av-zoom" data-zoom="' + esc(a.src) + '" data-cap="' + esc(cap || "") + '" role="button" tabindex="0" title="' + esc(cap || "") + '"><img src="' + esc(a.src) + '" alt="' + esc(cap || "") + '"></span>'; }
+    function hav(a, cap) { return '<span class="av av-zoom" data-zoom="' + esc(a.full || a.src) + '" data-cap="' + esc(cap || "") + '" role="button" tabindex="0" title="' + esc(cap || "") + '"><img src="' + esc(a.src) + '" alt="' + esc(cap || "") + '"></span>'; }
     var av = pav ? hav(pav, avCap(pav, t(pav.alt) || d.name)) : "";
     if (cp && cp.length > 1) av = '<span class="avpair">' + cp.map(function (a) { return hav(a, avCap(a, t(a.caption) || t(a.alt))); }).join("") + "</span>";
     else if (cp && cp.length === 1) av = hav(cp[0], t(cp[0].caption) || t(cp[0].alt) || d.name);
@@ -4396,7 +4459,7 @@
     if (cpExtra.length > 1 && (!img || cpExtra.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
       cpExtra.forEach(function (a) { shownSrc[normSrc(a.src)] = true; });
       h += '<div class="m-couple">' + cpExtra.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><figcaption>' + linkPeople(avCap(a, t(a.caption)), d.id, "span") + "</figcaption></figure>"; }).join("") + "</div>";
-    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && (/^sib-/.test(d.id) || /^inl-/.test(d.id) || PARENT_PROFILE_IDS.indexOf(d.id) >= 0) && pav && img.src === pav.src)) {
+    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && (/^sib-/.test(d.id) || /^inl-/.test(d.id) || /^kid-/.test(d.id) || PARENT_PROFILE_IDS.indexOf(d.id) >= 0) && pav && img.src === pav.src)) {
       
       shownSrc[normSrc(img.src)] = true;
       h += '<div class="m-img"><img src="' + esc(img.src) + '" alt="' + esc(t(img.alt)) + '" data-zoom="' + esc(img.src) + '"><div class="m-cap">' + linkPeople(avCap(img, t(img.caption)), d.id, "span") + "</div></div>";
